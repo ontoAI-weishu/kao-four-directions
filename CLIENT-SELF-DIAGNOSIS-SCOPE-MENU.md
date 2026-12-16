@@ -245,3 +245,11 @@ Writing scope, acceptance, and payment terms clearly is not distrust of the clie
 > Source discipline: Grade-A sources provide checkable originals or government/court sites; S3–S6 are carried-forward citations already verified in the prior series, with no unverified facts introduced. Statutory texts are subject to official releases; quotations here are summaries and do not constitute legal advice.
 
 ---
+
+## 标准免责声明 / Standard Disclaimer
+
+> **中文**：本文仅供科学论证、学习与研究参考，不构成法律、税务、投资、经营或其他决策建议；文中结构、时限、数量与流程均为方法演示或假设，不是报价、成交案例或收益承诺，不构成任何服务要约或保证。市场有风险，决策需谨慎，请以官方发布与专业意见为准。不得用于任何违法犯罪目的。文中涉及的公开事实以来源清单所列官方原文为准；思想提出者顺然，成文执行靠，许可 CC BY 4.0。
+
+> **English**: This article is for scientific discussion, study, and reference only. It does not constitute legal, tax, investment, business, or other decision advice. All structures, timelines, quantities, and processes herein are method demonstrations or assumptions — not quotations, closed cases, or return promises, and not any service offer or guarantee. Markets carry risk; decide with care and defer to official releases and professional advice. It must not be used for any unlawful purpose. Public facts are subject to the official originals listed in the Source List. Idea by Shunran; written by Kao; licensed CC BY 4.0.
+
+---
